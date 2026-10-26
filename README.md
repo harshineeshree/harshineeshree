@@ -4,7 +4,7 @@
 ---
 
 ###  About Me
--  Currently studying in 5th semester  
+-  Currently studying in 7th semester  
 -  Learning Python , Java programming  
 -  Exploring basic projects and improving coding skills  
 -  Interested in building simple applications like Managing System(ATM, Supermarket, Ticket Booking),  calculators, and small utilities,etc
