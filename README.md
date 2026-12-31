@@ -60,27 +60,38 @@ Upload a PDF, DOCX or TXT contract and get the parties, dates, payment terms, no
 
 ## Stack
 
+Every badge here is something I have used in a repository of mine or in a shipped build.
+
 **Languages**<br>
-![Python](https://img.shields.io/badge/Python-1f6feb?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-1f6feb?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-1f6feb?style=flat-square&logo=javascript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-1f6feb?style=flat-square&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square)
 
-**Backend & frontend**<br>
-![FastAPI](https://img.shields.io/badge/FastAPI-1f6feb?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-1f6feb?style=flat-square&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-1f6feb?style=flat-square&logo=vite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-1f6feb?style=flat-square&logo=supabase&logoColor=white)
+**AI & automation**<br>
+![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
-**AI & testing**<br>
-![Gemini API](https://img.shields.io/badge/Gemini%20API-1f6feb?style=flat-square&logo=googlegemini&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-1f6feb?style=flat-square&logo=pytest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-1f6feb?style=flat-square)
+**ML & notebooks**<br>
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![matplotlib](https://img.shields.io/badge/matplotlib-11557C?style=flat-square) ![seaborn](https://img.shields.io/badge/seaborn-4C72B0?style=flat-square) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
-**CI & version control**<br>
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1f6feb?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-1f6feb?style=flat-square&logo=git&logoColor=white)
+**Backend & data**<br>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-**Deploy**<br>
-![Docker](https://img.shields.io/badge/Docker-1f6feb?style=flat-square&logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-1f6feb?style=flat-square&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-1f6feb?style=flat-square&logo=render&logoColor=white)
+**Frontend**<br>
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Testing & CI**<br>
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Ship & run**<br>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
 
 ## On GitHub
 
-<p align="center">
-  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=harshineeshree&theme=github" alt="GitHub stats: stars, commits, pull requests, issues and repositories contributed to">
-  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=harshineeshree&theme=github" alt="Top languages by repository: Python, TypeScript, Java, Jupyter Notebook, JavaScript">
-</p>
+![Profile views](https://komarev.com/ghpvc/?username=harshineeshree&color=1f6feb&style=flat-square&label=profile+views) [![GitHub followers](https://img.shields.io/github/followers/harshineeshree?label=followers&style=flat-square&color=1f6feb)](https://github.com/harshineeshree?tab=followers)
+
+The last month of commits, straight from my own account. The two cards under it are what they add up to, and the languages my repositories are written in.
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=harshineeshree&days=31&bg_color=0d1117&color=8b949e&line=1f6feb&point=58a6ff&area=true&hide_border=true" alt="Daily contribution activity for harshineeshree over the last month">
+
+<img width="360" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=harshineeshree&theme=github_dark" alt="GitHub stats: stars, commits, pull requests, issues and repositories contributed to"> <img width="360" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=harshineeshree&theme=github_dark" alt="Top languages by repository: Python, TypeScript, Java, Jupyter Notebook, JavaScript">
 
 ## Get in touch
 
