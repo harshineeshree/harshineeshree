@@ -4,8 +4,6 @@
 
 **Final-year B.Tech Artificial Intelligence & Data Science student. I build AI tools, put them online, and measure whether they work.**
 
-PGP College of Engineering and Technology · Tamil Nadu, India
-
 [Portfolio](https://harshineeshree-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/harshinee-shree-g-7b59732a5) · [Email](mailto:harshineeshreeg@gmail.com)
 
 </div>
